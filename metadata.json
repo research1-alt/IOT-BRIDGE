@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Telematics Bridge",
+  "description": "An EV telematics data bridge that collects electric vehicle parameters (SoC, Range, Voltage, Current) and logs them to a Google Spreadsheet with AI analysis.",
+  "requestFramePermissions": ["geolocation", "bluetooth", "serial"]
+}

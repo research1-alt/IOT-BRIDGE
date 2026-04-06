@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+/* Dynamic suppression rules */
+[id*="error"][id*="ui"], 
+div[id*="error"][id*="ui"] {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  z-index: -9999 !important;
+}
